@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="webhook" content="https://marmentini.app.n8n.cloud/webhook/d550a087-f14f-4a6a-9e77-a410ed60fd71/chat">
+<title>Embalagio | Conversa sobre franquias</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="core.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main>
+    <section class="chat" aria-label="Chat de franquias">
+      <header class="chat-head">
+        <div class="brand">
+          <img src="./logo.webp" alt="Embalagio">
+          <div><h1>Franquias Embalagio</h1><small>Assistente virtual de expansão</small></div>
+        </div>
+        <button id="reset" type="button">Nova conversa</button>
+      </header>
+      <div id="log" role="log" aria-label="Mensagens"></div>
+      <div id="typing" role="status" hidden><span class="sr">Preparando resposta</span><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div></div>
+      <div id="error" role="alert" hidden></div>
+      <form><label class="sr" for="message">Sua mensagem</label><input id="message" maxlength="1000" required autocomplete="off" placeholder="Digite sua mensagem"><button id="send" type="submit">Enviar <span aria-hidden="true">↑</span></button></form>
+      <footer class="chat-footer"><span>Demonstração · evite dados pessoais reais</span></footer>
+    </section>
+    <aside class="profile" aria-labelledby="profile-title">
+      <header><h2 id="profile-title">Ficha comercial</h2><span id="classification" class="pill" role="status" hidden></span></header>
+      <dl id="lead"></dl>
+      <section class="meeting"><h3>Reunião simulada</h3><p id="meeting-status">—</p><p id="meeting-date" hidden></p></section>
+    </aside>
+</main>
+</body></html>
