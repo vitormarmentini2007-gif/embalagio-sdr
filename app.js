@@ -52,7 +52,7 @@ function updateProfile({lead, classification: status, meeting}) {
         field.textContent = key === 'capital' ? money.format(value) : value + (value === 1 ? ' mês' : ' meses');
       }
     } else if (typeof value === 'string' && value.trim()) {
-      field.textContent = key === 'phone' ? maskedPhone : protect(value);
+      field.textContent = key === 'phone' && /^\(00\) 9\d{4}-\d{4}$/.test(value) ? value : protect(value);
     }
   }
   if (typeof status === 'string' && status.trim()) {
